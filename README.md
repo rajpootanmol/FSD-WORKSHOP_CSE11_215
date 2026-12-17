@@ -1,47 +1,49 @@
 # HRMS Workshop
 
-A simple Human Resource Management System (HRMS) built with Node.js, Express, MongoDB, and React.
+A Human Resource Management System (HRMS) built with Node.js, Express, MongoDB, and React.
 
 ## Prerequisites
-
 - Node.js (v22+)
-- MongoDB running locally on port `27017`
+- MongoDB
 
 ## Setup & Run
 
 1. Install dependencies:
-   ```powershell
+   ```bash
    npm install
-   ```
+npm run admin
+npm run build
+npm start
 
-2. Create `.env` from `.env.example` and set your local MongoDB URI and admin credentials:
-   ```powershell
-   Copy-Item .env.example .env
-   ```
-   Example `.env`:
-   ```env
-   MONGO_URI=mongodb://127.0.0.1:27017/hrms
-   ADMIN_EMAIL=admin@example.org
-   ADMIN_PASSWORD=yourpassword
-   ```
 
-3. Create the Admin account (run once):
-   ```powershell
-   npm run admin
-   ```
 
-4. Build the frontend and start the server:
-   ```powershell
-   npm run build
-   npm start
-   ```
+cat > README.md <<'EOF'
+# HRMS Workshop
 
-5. Open `http://localhost:3000` in your browser and log in with your admin credentials.
+A Human Resource Management System (HRMS) built with Node.js, Express, MongoDB, and React.
 
-For frontend development with live reload, run `npm run dev` in a second terminal while the backend is running.
+## Prerequisites
+- Node.js (v22+)
+- MongoDB
 
-## Features
+## Setup & Run
 
-- **Admin**: Manage departments, employees, user logins, attendance, leave approvals, and payroll.
-- **Manager**: View assigned department staff, mark attendance, and approve or reject team leave requests.
-- **Employee**: Mark daily check-in/check-out, apply for leaves, view salary slips, and check notifications.
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Seed admin user:
+```bash
+npm run admin
+```
+
+3. Build the frontend:
+```bash
+npm run build
+```
+
+4. Start the application:
+```bash
+npm start
+```
